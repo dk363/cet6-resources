@@ -6,3 +6,5 @@
 每一次四六级都有三套卷子。每套卷子只有听力是【素材相同，选项顺序不同】，阅读、作文、翻译都是一套一版
 核对答案时请参照选项，不要看ABCD
 
+Fork from this repo: https://github.com/YinsinSirius/CET6-Resources. 
+去掉了 四级 和其他的资源, 仅保留了六级 PDF. 
